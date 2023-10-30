@@ -6,7 +6,7 @@ Wild is a 2D pixelart side-scrolling platformer where you explore and survive a 
 
 **Links**
 
-[2d Sprite Animation](https://docs.godotengine.org/en/stable/tutorials/animation/index.html)
+[2d Sprite Animation](https://docs.godotengine.org/en/stable/tutorials/2d/2d_sprite_animation.html)
 
 [Animation](https://docs.godotengine.org/en/stable/tutorials/animation/index.html)
 
