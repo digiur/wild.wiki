@@ -16,6 +16,8 @@ Zone
 
 Scene
 
+Terrain
+
 Surfacing
 
 Biome [Planned]
